@@ -26,7 +26,7 @@ Lets combine these two ideas into a low risk trading strategy. You could split y
 4. Liquidating LT's loan will exchange your DAI for REP which you'll then immediately sell for DAI, earning a 5% return on this portion of the portfolio.
 5. Split profits between the two sleeves, expand your short, and repeat starting at step 3.
 	
-It may be readily apparent, but this strategy profits in two ways:
+Thankfully this can be scripted and automated without too much difficulty. Let me know in the comments if you're interested in seeing some sample code. Now it may be readily apparent, but this strategy profits in two ways:
 
 * Each liquidation step in this maneuver grows your total capital by 2% (5% incentive x 40% of portfolio) which you would split and add back into each sleeve of the strategy. Automating this strategy, you could conservatively run the steps once every 2 minutes earning an hourly return of 80%. The scale of the attack could therefore grow quite rapidly. 
 * The liquidation steps create a sustained and rapidly growing selling pressure on the price of REP until LT's loan is restored to the target 150% collateral ratio. This steady selling pressure should strongly benefit the short sleeve of this strategy.
