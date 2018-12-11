@@ -1,13 +1,13 @@
 # How to run a speculative attack on Augur's REP token using Compound Finance
 
-There have been a number of great articles and Twitter threads highlighting the current situation on Compound finance where a trader has opened a massive loan using 7% of the supply of Augur's REP token. In this article, we'll explore what could happen next thanks to the unique features offered by Compound.  First, here's a selection of what's been written so far:
+There have been a few excellent articles and Twitter threads highlighting the current situation on Compound Finance where a trader has opened a massive loan using 7% of the supply of Augur's REP token. In this article, we'll take things further and explore what could happen next thanks to the unique features offered by Compound.  First, here's a selection of what's been written so far:
 
 * 12/4 Max Bronstein's [Twitter thread])https://twitter.com/max_bronstein/status/1070110418276777984)
 * 12/4 Eric Conner's [Twitter thread](https://twitter.com/econoar/status/1070174096002973696)
 * 12/5 Hassen Naas' ["What's going on with Dai on Compound.Finance"](https://medium.com/@hassen_naas/whats-going-with-dai-on-compound-finance-3b175faee89d)
 * 12/6 Matt Leibowitz's ["A Tale of Three Dapps"](https://medium.com/@matteoleibowitz/a-tale-of-three-dapps-259d43a4b0c9)
 
-To summarize, a large trader, who we will refer to as LT moving forward, sent 7% of the total REP supply to Compound to use as collateral for a large DAI loan. LT actually kept another 3% of REP's total supply in their account so in total LT controls over 10% of the REP supply. LT also appears to own over 1% of the supply for MKR, and has a large Maker CDP open with about 1/1000th of the total ETH supply valued at over $8 million today.
+To summarize, a large trader, who we will refer to as LT moving forward, sent 7% of the total REP supply to Compound to use as collateral for a large DAI loan. LT actually kept another 3% of REP's total supply in a separate [address](0xdBA6026ced2C415bBa7Fb8dfc2754556FF56aEcd) so in total LT controls over 10% of the REP supply. LT also appears to own over 1% of the supply of MKR tokens, and has a large Maker CDP open with about 1/1000th of the total ETH supply valued at over $8 million today.
 
 Thanks to the authors of the above threads and articles, we know that LT used the DAI loan to purchase ETH which they added to their existing Maker CDP. In effect, LT used their REP tokens as collateral for a margin long position on ETH. Matt, from Crypto Chat, outlines several possible actions LT could have taken instead of using Compound for a loan. These include selling REP for ETH or borrowing ETH directly, and helps us draw some implications about LT's motives. However, since Matt’s article LT has added more REP to the loan from Compound which seems to support the idea that LT simply wants to increase exposure to ETH at these prices without reducing their long exposure to REP.
 
@@ -16,9 +16,9 @@ The impetus for this article came from an internal debate around a point Matt br
 If the value of LT's collateral (REP tokens) ratio falls below 150% of the value of LT's DAI loan, anyone may then call the liquidateBorrow() function on the [Money Market](https://etherscan.io/address/0x3fda67f7583380e67ef93072294a7fac882fd7e7#readContract) smart contract. Under this scenario, Compound basically offers up a portion of LT's REP tokens at a 5% discount to incentivize market participants to return LT's loan to a 150% collateral ratio. Now as mentioned, Matt expressed concern that a 5% discount may be insufficient incentive given the transitory holding risk of an illiquid asset like REP. This is a legitimate concern as REP’s price could easily fall more than 5% before you manage to send it to an exchange and sell it. However there are two important points to highlight:
 
 * You earn 5% not once, but on each and every liquidation transaction. Given the significant size of LT's loan, a small trader coming in with say $10,000 and a little scripting could run 30 successive liquidations in an hour compounding their capital by each time for a net gain of over %80 (details below). The hour time frame chosen is arbitrary and the exact profit potential depends on your starting capital and how far the value of LT's collateral has fallen.
-* Compound has fundamentally altered the overall ERC20 market structure by giving us a liquid market to borrow and short REP, thereby lowering the risk of holding REP while liquidating LT's loan.
+* Compound has altered the overall ERC20 market structure by giving us a large, liquid market to borrow and short REP, thereby lowering the risk of holding REP while liquidating LT's loan.
 
-Combining these two ideas, you could split your funds 60:40 into a short sleeve and a liquidation sleeve to create a low risk strategy. Here are the steps:
+Lets combine these two ideas into a low risk trading strategy. You could split your funds 60:40 into a short sleeve and a liquidation sleeve. The 60:40 ratio was selected so that once we short REP on Compound at a %150 collateral ratio the two positions will be equal in size. Here are the steps:
 
 1. For the short sleeve, use Compound to deposit DAI and borrow REP. You can borrow up to 66% of the value of your DAI deposit and, in a twist of irony, you would probably be borrowing REP tokens directly from LT.
 2. Sell the REP for DAI to turn this into a proper short position.
