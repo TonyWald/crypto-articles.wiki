@@ -1,5 +1,5 @@
 # Are Lenders at Risk on Compound Finance? A Tale of Liquidation
-(changing title to make the connotation a bit less negative)
+_**(changing title to make the connotation a bit less negative)**_
 
 There have been a few excellent articles and Twitter threads highlighting the current situation on Compound Finance where a trader has opened a massive loan using 7% of the supply of Augur's REP token. In this article, we'll take things further and explore what could happen next thanks to the unique features offered by Compound.  First, here's a selection of what's been written so far:
 
