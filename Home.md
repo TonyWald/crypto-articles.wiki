@@ -2,7 +2,7 @@
 
 There have been a few excellent articles and Twitter threads highlighting the current situation on Compound Finance where a trader has opened a massive loan using 7% of the supply of Augur's REP token. In this article, we'll take things further and explore what could happen next thanks to the unique features offered by Compound.  First, here's a selection of what's been written so far:
 
-* 12/4 Max Bronstein's [Twitter thread])https://twitter.com/max_bronstein/status/1070110418276777984)
+* 12/4 Max Bronstein's [Twitter thread](https://twitter.com/max_bronstein/status/1070110418276777984)
 * 12/4 Eric Conner's [Twitter thread](https://twitter.com/econoar/status/1070174096002973696)
 * 12/5 Hassen Naas' ["What's going on with Dai on Compound.Finance"](https://medium.com/@hassen_naas/whats-going-with-dai-on-compound-finance-3b175faee89d)
 * 12/6 Matt Leibowitz's ["A Tale of Three Dapps"](https://medium.com/@matteoleibowitz/a-tale-of-three-dapps-259d43a4b0c9)
