@@ -41,5 +41,3 @@ This story reminds me in some ways of the infamous [London Whale](https://www.bl
 No single trader had the scale to bring down the London Whale, but once his positions were inferred, the huge potential profits of liquidating JPM created a spiral even a massive war chest could not overcome. Could we see a similar dynamic here? Time will tell, but I suspect if we get anywhere near LT's liquidation price (REP $3.20), we may see a rapid and reflexive collapse in the price of REP. Leverage has a way of making you look like a genius or a fool. Buffet said it best: "Only when the tide goes out do you discover who's been swimming naked".
 
 Note: After reviewing this article, Calvin also mentioned that the Compound team has been closely been monitoring this situation and is very interested in pursuing techniques to obscure user transactions, perhaps using something like AZTEC. 
-
-Disclosure: I have a long term position in REP tokens but may open a tactical short position depending on market conditions.
